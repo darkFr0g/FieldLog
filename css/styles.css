@@ -66,7 +66,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--font);min-height:10
 .seg-btn{border:none;background:none;padding:7px 11px;font-size:12px;font-weight:800;color:var(--ink-3);cursor:pointer;font-family:var(--font)}
 .seg-btn.active{background:var(--green);color:#fff}
 
-.nav{background:#111;border-bottom:none;display:flex;position:sticky;top:0;z-index:100}
+.nav{background:#111;border-bottom:none;display:flex;position:sticky;top:0;z-index:100;padding-top:env(safe-area-inset-top,0px)}
 .nav-btn{flex:1;padding:13px 4px 11px;border:none;background:none;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#666;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;font-family:var(--font);transition:color .15s}
 .nav-btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .nav-btn.active{color:#fff}
